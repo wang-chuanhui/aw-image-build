@@ -1,0 +1,10 @@
+build/ccache/
+build/debug
+build/rootfs-base/
+out
+build/tmp
+.tmp/
+build/debs/jammy
+build/debs/kernel
+build/debs/u-boot
+toolchains
