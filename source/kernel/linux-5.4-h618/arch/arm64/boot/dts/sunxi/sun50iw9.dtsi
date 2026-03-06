@@ -517,6 +517,7 @@
 				ss-coefficient = <36>;
 				ff-coefficient = <291>;
 			};
+			status = "okay";
 		};
 
 		lcd0: lcd0@1c0c000 {
